@@ -491,8 +491,8 @@ async function callGemini(prompt, audioData = null) {
         }
         return null;
     }
-    // 更新為最新的模型 (gemini-2.5-flash)，該模型支援多模態 (Multimodal) 包含音頻
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${UUF6}`;
+    // 模型改為 gemini-3.5-flash-lite，該模型支援多模態 (Multimodal) 包含音頻
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${UUF6}`;
 
     let parts = [{ text: prompt }];
     if (audioData) {
